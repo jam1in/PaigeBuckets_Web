@@ -1,0 +1,80 @@
+/* Changing font style */
+h1 {
+  text-transform: uppercase;
+  text-align: center;
+  font-family: "Exo", sans-serif;
+}
+
+/* Changing font style */
+h2 {
+  font-size: large;
+  font-family: "Exo", sans-serif;
+}
+
+/* Changing background color */
+body {
+  background-color: #cbc3e3;
+  margin: 0px;
+}
+
+/* Changing font style for p and the list  */
+p,
+li {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* changing font style for caption of the image */
+figcaption {
+  text-align: center;
+  font-family: "Exo", sans-serif;
+  font-size: 14px;
+}
+
+/* Changing the background color for the footer  */
+footer {
+  background-color: white;
+  padding: 10px 10px;
+  font-family: "Instrument Serif", serif;
+}
+
+.navbars ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: whitesmoke;
+}
+
+.navbars ul li {
+  float: left;
+}
+
+.navbars ul li a {
+  display: inline-block;
+  color: black;
+  text-align: center;
+  padding: 10px 10px;
+  text-decoration: none;
+}
+
+.navbars ul li a:hover {
+  background-color: #cbc3e3;
+}
+
+/* img positioning  */
+img {
+  max-width: 100%;
+  display: block;
+  margin: auto;
+}
+
+/* Creating padding for article */
+#Background,
+#Career,
+#Achievements,
+#ext {
+  padding: 15px;
+  border: 10px;
+}
